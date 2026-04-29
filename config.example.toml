@@ -1,0 +1,4 @@
+[mcp_servers.packy_image]
+command = 'C:\Program Files\nodejs\node.exe'
+args = ['C:\Users\你的用户名\.codex\tools\packy-image-mcp\server.mjs']
+startup_timeout_sec = 120

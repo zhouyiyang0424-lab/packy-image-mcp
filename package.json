@@ -1,0 +1,14 @@
+{
+  "name": "packy-image-mcp",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Global MCP server for PackyAPI GPT-Image-2 generation",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.1.12"
+  }
+}
